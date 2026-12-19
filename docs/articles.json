@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:44:04.402882+09:00",
+ "updated_at": "2026-12-20T01:48:43.503079+09:00",
  "genres": [
   "政治",
   "経済",
@@ -378,50 +378,388 @@
   {
    "id": "6ddf8ffc8bec6578",
    "until": "2026-12-24T11:44:04.402882+00:00"
+  },
+  {
+   "id": "cf85d39e75dadb98",
+   "until": "2026-12-24T16:48:43.503079+00:00"
+  },
+  {
+   "id": "e82715f040077eff",
+   "until": "2026-12-24T16:48:43.503079+00:00"
+  },
+  {
+   "id": "30b078e7f73c1842",
+   "until": "2026-12-24T16:48:43.503079+00:00"
+  },
+  {
+   "id": "a64e735c13fc0aa8",
+   "until": "2026-12-24T16:48:43.503079+00:00"
+  },
+  {
+   "id": "6fa68174531cf557",
+   "until": "2026-12-24T16:48:43.503079+00:00"
+  },
+  {
+   "id": "cebcd543758a1dcd",
+   "until": "2026-12-24T16:48:43.503079+00:00"
   }
  ],
  "count": 300,
  "digest": {
-  "headline": "日本銀行の利上げと安全保障の見直し、日米の動きを伝えるニュース",
+  "headline": "日本の防衛費増額や日銀の利上げ、中東情勢の動き",
   "points": [
    {
-    "text": "日本銀行が金利をおよそ31年ぶりの高さに引き上げ、住宅ローンや賃貸の家賃、株式市場などに様々な影響が出ています。",
-    "ids": [
-     "09e2496bdfb488cd",
-     "ce7e3a4b96c63304",
-     "dcd6a6f306e60bd9"
-    ]
-   },
-   {
-    "text": "政府は防衛費を大きく増やす方針や計画を進めており、ガソリン価格の目標を春先まで据え置くことも決定しました。",
+    "text": "日本政府は、防衛費を大きく増やす計画を決め、今後の契約の総額が70兆円規模になることが示されました。",
     "ids": [
      "90823de47ca911aa",
-     "da8ed3c38b15a615",
-     "1232279359c8859d"
+     "715014776895a867"
     ]
    },
    {
-    "text": "アメリカ政府が半導体に関する貿易ルールに絡んだとして日本企業3社を輸出規制のリストに新たに追加しました。",
+    "text": "日本銀行の利上げ決定により、住宅ローンを利用する人から不安の声が上がり、賃貸の家賃にも影響が出始めています。",
     "ids": [
+     "09e2496bdfb488cd",
+     "ce7e3a4b96c63304"
+    ]
+   },
+   {
+    "text": "イスラエル軍がガザ地区やヨルダン川西岸地区などで大規模な作戦や長期駐留の方針を示し、周辺での緊張が続いています。",
+    "ids": [
+     "f13f9677829b8b17",
+     "10af867c65e50c68",
+     "f2246d18e9e544bc"
+    ]
+   },
+   {
+    "text": "アメリカ政府がイスラエルなどへの武器売却を進める一方、日本企業3社を輸出禁止の対象に指定しました。",
+    "ids": [
+     "4d4879ce772c4182",
      "6ca7fd7ff6799b2b",
      "78c56e877ee042bd"
-    ]
-   },
-   {
-    "text": "ウクライナのゼレンスキー大統領が一時的な停戦の継続を希望したほか、北朝鮮で核戦力強化などを話し合う会議が始まりました。",
-    "ids": [
-     "b58a1716911899cb",
-     "247b14b0b425b91f"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-16T20:49:05.550015+09:00",
-  "generated_at": "2026-12-19T20:49:07.263500+09:00",
+  "from": "2026-12-17T01:49:14.423682+09:00",
+  "generated_at": "2026-12-20T01:49:16.542453+09:00",
   "article_count": 24,
-  "sig": "bf30d677b8cb"
+  "sig": "2af16b3b1964"
  },
  "items": [
+  {
+   "id": "107863f83488ace9",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "title_original": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "source": "BBC News",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+   "region": "海外",
+   "published": "2026-12-19T16:20:25+00:00",
+   "title_ja": "ルーマニア、ロシアが貨物船を攻撃したと非難",
+   "one_line": "ルーマニアの海域で貨物船がロシアから攻撃を受けたと、ルーマニア側が訴えました。",
+   "what": "ヨーロッパの国ルーマニアが、ロシアが同国の海域にある3つの貨物船を攻撃したと主張し、大きな問題となっています。ヨーロッパ全体で、ウクライナを支える国々に対するロシアの動きへの不安が強まっています。",
+   "background": "北大西洋条約機構（NATO）は、加盟国が攻撃されたときにみんなで助け合う決まりを持つ、国同士の大きなグループです。ルーマニアもこのグループに入っており、ロシアとウクライナをめぐる緊張がましています。",
+   "impact": "今すぐ私たちの生活が直接変わるわけではありませんが、遠いヨーロッパでのこうした国同士の争いや安全をめぐる問題は、世界の平和や経済に影響を与えることがあります。",
+   "genre": "国際",
+   "category": "安全保障・防衛",
+   "terms": [
+    {
+     "word": "北大西洋条約機構（NATO）",
+     "meaning": "北アメリカとヨーロッパの国々が、お互いの安全を守るために作ったグループのことです。"
+    }
+   ],
+   "importance": 4
+  },
+  {
+   "id": "6a0c6dca159cb211",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+   "title_original": "Rubio says Somali refugees in US without permanent residence status can be deported",
+   "source": "The Guardian",
+   "image": "https://i.guim.co.uk/img/media/3909ab81ab8a444b8ba7a5ffe0a4ec308a0159e0/425_0_4514_3611/master/4514.jpg?width=140&quality=85&auto=format&fit=max&s=57d6fc609c2ace65b6f13bc581d53b42",
+   "region": "海外",
+   "published": "2026-12-19T16:16:45+00:00",
+   "title_ja": "アメリカ、永住権のないソマリア難民の強制送還方針",
+   "one_line": "アメリカの国務長官が、永住権を持たないソマリア難民を国外へ送る方針を示しました。",
+   "what": "アメリカの国務長官であるマルコ・ルビオ氏は、永住権（長く住むための正式な許可）を持っていないソマリアからの難民が国の安全を脅かすおそれがあると判断しました。これにより、国土安全保障省が国外へ退去させる手続きを始められるようになりました。",
+   "background": "難民とは、争いや災害などの理由で自分の国にいられなくなり、ほかの国に逃れてきた人たちのことです。国によって、外国から来た人を受け入れたり、国内にとどまらせたりするかどうかを決めるルールや法律があります。",
+   "impact": "今すぐ私たちの暮らしに直接的な影響はありませんが、アメリカの外国からの人々の受け入れや国の安全に関する方針の変化は、世界中の移動のルールや移民問題に大きな影響を与えます。",
+   "genre": "国際",
+   "category": "アメリカ",
+   "terms": [
+    {
+     "word": "永住権",
+     "meaning": "外国人がその国に期限を決められず、ずっと住み続けることができる権利のことです。"
+    },
+    {
+     "word": "国土安全保障省",
+     "meaning": "アメリカの国内の安全や災害対策、国境の管理などを担当する政府の組織です。"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b4e566b4bf8d7c2f",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+   "title_original": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "source": "BBC News",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+   "region": "海外",
+   "published": "2026-12-19T15:59:59+00:00",
+   "title_ja": "ウクライナ、首都での自動車爆弾事件の容疑者を特定",
+   "one_line": "ウクライナで高官が亡くなった自動車爆弾事件について、容疑者が特定されました。",
+   "what": "ウクライナの首都キーウで、高い地位にある軍の将軍が自動車爆弾によって殺害された事件で、ウクライナの当局が容疑者を特定したと発表しました。テロなどの罪で裁くための手続きが進められています。",
+   "background": "ウクライナとロシアの間では、長年にわたって軍事的な衝突が続いており、国内の安全を守るための警備や、スパイ行為、要人をねらった事件などがたびたび起きています。",
+   "impact": "今すぐ私たちの生活が直接変わるわけではありませんが、ウクライナ国内での治安や要人をねらった事件の動向は、現地の情勢や今後の国際的な話し合いに影響を与えます。",
+   "genre": "国際",
+   "category": "ウクライナ・ロシア",
+   "terms": [],
+   "importance": 3
+  },
+  {
+   "id": "4d4879ce772c4182",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+   "title_original": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+   "source": "The Guardian",
+   "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
+   "region": "海外",
+   "published": "2026-12-19T15:55:16+00:00",
+   "title_ja": "アメリカ政府がイスラエルなどへの武器の売却を議会に連絡しました",
+   "one_line": "アメリカ政府が、イスラエルやアラブ首長国連邦などに総額約78億ドルの武器を売る手続きを進めています。",
+   "what": "アメリカの政権が、イスラエルやアラブ首長国連邦など4つの国や地域に対して、およそ77億7500万ドル分の武器を売る方針を議会に知らせたことが分かりました。この中にはイスラエル向けの攻撃用の武器も含まれています。",
+   "background": "国と国が武器を売買するときには、自国の安全保障や国際関係に大きな影響があるため、政府だけで決めず、議会に知らせてチェックを受ける仕組みをとるのが一般的です。アメリカでは、大統領の政権が武器を売る計画を立てると、議会に事前に知らせて話し合うことになっています。",
+   "impact": "今すぐ私たちの暮らしや家計が変わるわけではありませんが、中東などの世界の地域で争いが続いている場所へ武器が渡ることは、国際的な緊張を高める要因になり、世界全体の安全保障に大きな影響を与えます。",
+   "genre": "国際",
+   "category": "安全保障・防衛",
+   "terms": [
+    {
+     "word": "国務省",
+     "meaning": "アメリカの政府の中で、ほかの国との外交や国際関係を担当する組織のことです。"
+    }
+   ],
+   "importance": 4
+  },
+  {
+   "id": "2216d25cb2c55370",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "title_original": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "source": "Al Jazeera",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1-1797688331.jpg?resize=1920%2C1440",
+   "region": "海外",
+   "published": "2026-12-19T15:45:05+00:00",
+   "title_ja": "レバノン南部での攻撃で2人が死亡、国連平和維持軍は撤退の準備へ",
+   "one_line": "レバノン南部でイスラエル軍によるとみられる攻撃で2人が死亡し、国連の平和維持軍が撤退の準備を進めています。",
+   "what": "レバノンの南部でイスラエルの攻撃があり、2人が亡くなりました。この地域ではイスラエルが土地を占領し続けており、同じタイミングで、現地の平和を守るための国連平和維持軍が撤退の準備を始めています。",
+   "background": "国連平和維持軍は、争いが起きた地域の停戦を守ったり、住民の安全を助けたりするために、世界各地の国から集まった兵士で組織される部隊です。現地が危険になったり、任務の状況が変わったりすると、撤退することがあります。",
+   "impact": "今すぐ私たちの毎日の生活が直接変わるわけではありませんが、中東地域での争いがさらに激しくなったり、国際的な平和の仕組みが変わったりすることで、世界の経済や安全に影響を及ぼすことがあります。",
+   "genre": "国際",
+   "category": "中東",
+   "terms": [
+    {
+     "word": "国連平和維持軍",
+     "meaning": "国際連合が、争いの起きた地域に派遣し、平和を守るために活動する軍隊のことです。"
+    }
+   ],
+   "importance": 4
+  },
+  {
+   "id": "546f469f094dac47",
+   "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "title_original": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+   "source": "The New York Times",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
+   "region": "海外",
+   "published": "2026-12-19T15:37:06+00:00",
+   "title_ja": "ナガ族が先祖の骨をイギリスからインドへ初めて返還",
+   "one_line": "インドの先住民族ナガ族が、イギリスに渡っていた先祖の骨を長年の交渉の末に自分たちの土地へ連れ帰りました。",
+   "what": "インドのナガ族の人々が、かつてイギリスに持ち去られていた先祖の骨を、長年かけて母国インドへ戻しました。戻された骨の埋葬は、これまで分かれて暮らしていたナガ族の人々が一つにまとまる象徴的な出来事となりました。",
+   "background": "歴史的な経緯から、ある国や地域にあった文化財や先祖の遺骨が、別の国や地域に持ち出されたままになっていることがあります。近年、本来の持ち主である先住民族や国へそれらを返還する動きが世界中で進められています。",
+   "impact": "今すぐ私たちの暮らしや仕事に直接の変わりはありませんが、世界各地に残る歴史的な不公平を正したり、先住民族の文化や権利を大切にしたりする国際的な取り組みの一つです。",
+   "genre": "国際",
+   "category": "その他の地域",
+   "terms": [
+    {
+     "word": "先住民族",
+     "meaning": "その土地に昔から住んでいて、自分たちの文化や言葉を大切に守り続けている人たちのことです。"
+    }
+   ],
+   "importance": 2
+  },
+  {
+   "id": "f2246d18e9e544bc",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "title_original": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "source": "Al Jazeera",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&quality=80",
+   "region": "海外",
+   "published": "2026-12-19T15:11:58+00:00",
+   "title_ja": "イスラエル軍がヨルダン川西岸地区で大規模な作戦",
+   "one_line": "イスラエル軍が、パレスチナ人が暮らすヨルダン川西岸地区で町への立ち入りや逮捕をおこなっています。",
+   "what": "イスラエル軍が、占領しているヨルダン川西岸地区の各地で大規模な作戦をおこないました。多くの町に入り込んで、パレスチナ人の人々を逮捕しています。",
+   "background": "ヨルダン川西岸地区は、イスラエルとパレスチナの間で長年、土地の所有や支配をめぐって争いが続いている場所です。イスラエル軍がこの地域に兵士を送り込み、取り締まりや作戦をすることは、これまでも度々おこなわれてきました。",
+   "impact": "私たちの毎日のくらしに直接すぐ影響が出るわけではありませんが、世界の平和や安全を考える上で、中東の動きはとても大切なニュースです。",
+   "genre": "国際",
+   "category": "中東",
+   "terms": [
+    {
+     "word": "ヨルダン川西岸地区",
+     "meaning": "中東にある土地の名前です。イスラエルとパレスチナの双方が関わっており、長い間争いが続いている場所の一つです。"
+    }
+   ],
+   "importance": 4
+  },
+  {
+   "id": "7d651606c15eb993",
+   "url": "https://www.sankei.com/article/20261220-JJUNG7YAMZIUJCV5HHPUCMVVDQ/?outputType=asynd",
+   "title_original": "ウクライナで人気のザルジニー元司令官が駐英大使辞表提出、次期大統領選準備の憶測も",
+   "source": "産経新聞 国際",
+   "image": "https://www.sankei.com/resizer/v2/KPZQ637MD5LNNGFEJBVXYHDLEE.jpg?auth=aef066351ce91ecd3ebf6ca03dda10d86f20ea2d79395d0e096ce594d4aac532&quality=50&focal=529%2C273&width=1200&height=675",
+   "region": "国内",
+   "published": "2026-12-19T15:01:21+00:00",
+   "title_ja": "ウクライナの駐イギリス大使が辞表を提出",
+   "one_line": "ウクライナの人気が高い元軍のトップがイギリスの大使をやめるための書類を出しました。",
+   "what": "ウクライナで人気を集めている、元司令官のザルジニー氏が、イギリスに駐在する大使の仕事をやめるための辞表を提出しました。次の大統領選挙に向けた準備ではないかと、さまざまな憶測が流れています。",
+   "background": "国と国の外交を進めるため、外国に大使という代表を派遣します。また、国をまとめて指導する大統領を選ぶ選挙は、国のリーダーを決めるための非常に大切な仕組みです。",
+   "impact": "今すぐ私たちの生活が直接変わることはありませんが、ウクライナの政治のあり方や、これからの国の方向性に大きな影響を与える動きとして注目されています。",
+   "genre": "国際",
+   "category": "ウクライナ・ロシア",
+   "terms": [
+    {
+     "word": "駐英大使",
+     "meaning": "自分の国の代表として、イギリスに滞在しながら話し合いや外交をおこなう仕事のことです。"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "7924ad79636b9c00",
+   "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+   "title_original": "Hezbollah Demonstrations Shut Down Beirut Streets",
+   "source": "The New York Times",
+   "image": "",
+   "region": "海外",
+   "published": "2026-12-19T14:20:43+00:00",
+   "title_ja": "レバノンでヒズボラによる道路封鎖や抗議活動が発生",
+   "one_line": "レバノンで12月上旬から、ヒズボラのメンバーが道路をふさいだり抗議デモを行ったりしています。",
+   "what": "12月上旬から、中東の国レバノン各地で「ヒズボラ」のメンバーが道路をふさいだり、抗議する集まりを開いたりしています。",
+   "background": "国の中で意見が合わなくなったり、くらしが苦しくなったりしたとき、人びとが自分の考えを伝えるために道路をふさいだり、集まって抗議したりすることが世界各地で起きます。",
+   "impact": "今すぐ私たちの日本のくらしに直接影響が出るものではありませんが、海外の治安や安全の様子がどうなっているかを知る上で大切なニュースです。",
+   "genre": "国際",
+   "category": "中東",
+   "terms": [
+    {
+     "word": "ヒズボラ",
+     "meaning": "レバノンを中心に活動している組織の名前です。"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b73a39fc588ca6d2",
+   "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+   "title_original": "In Cuba, solar power drive accelerates in face of US oil blockade",
+   "source": "France 24",
+   "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
+   "region": "海外",
+   "published": "2026-12-19T14:20:32+00:00",
+   "title_ja": "キューバで太陽光発電への切り替えが急ピッチで進行",
+   "one_line": "キューバで、アメリカによる石油の制限に対抗するため太陽光発電を進める動きが加速しています。",
+   "what": "キューバで、太陽の光を使って電気を作る「太陽光発電」への切り替えが急いで進められています。これはアメリカによる石油の輸入を制限する動きに対応するためと伝えられています。",
+   "background": "多くの国は、電力をつくるために石油などの燃料をほかの国から買って使っています。しかし、国と国との関係や制限によって燃料が手に入りにくくなると、自分たちの国にある太陽の光などのエネルギーを使おうとする動きが強まります。",
+   "impact": "今すぐ私たちの生活が直接変わるわけではありませんが、世界中でエネルギーをどうやって確保するかという問題が、国によって様々な形で起きていることを示しています。",
+   "genre": "国際",
+   "category": "エネルギー・環境",
+   "terms": [
+    {
+     "word": "太陽光発電",
+     "meaning": "太陽の光を当てて、電気をつくる仕組みや方法のことです。"
+    },
+    {
+     "word": "石油",
+     "meaning": "ガソリンや電気を作るもとになる、地下から採れる黒っぽい液体です。"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "f13f9677829b8b17",
+   "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+   "title_original": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+   "source": "France 24",
+   "image": "https://s.france24.com/media/display/10d67120-fbb6-11f1-aac9-93f4f5b28d02/w:1024/p:16x9/capture-04216b81.jpg",
+   "region": "海外",
+   "published": "2026-12-19T14:15:42+00:00",
+   "title_ja": "イスラエル軍のガザ地区での長期駐留方針に反発の声",
+   "one_line": "イスラエルのガディ・アイゼンコット首相が、軍隊を当分の間ガザ地区にとどまらせる考えを示しました。",
+   "what": "イスラエルのガディ・アイゼンコット首相が、イスラエル軍が当分の間ガザ地区にとどまり続けるという考えを示したことに対し、ハマスの高官が停戦を無視していると非難しました。",
+   "background": "イスラエルとガザ地区を拠点とするハマスの間では、長い間争いが続いてきました。争いをやめるための「停戦」の話し合いが行われる一方で、お互いの軍隊をどうするのかをめぐって意見が対立することがあります。",
+   "impact": "日本への直接的な影響はすぐにはありませんが、中東地域の安定や、世界全体の平和や貿易の安全に関わる重要な問題です。",
+   "genre": "国際",
+   "category": "中東",
+   "terms": [
+    {
+     "word": "停戦",
+     "meaning": "争い合っている国やグループが、お互いに攻撃をやめることで話し合っている状態です。"
+    },
+    {
+     "word": "首相",
+     "meaning": "国の中で政治の責任を一番多く持つ、リーダーの人をいいます。"
+    }
+   ],
+   "importance": 4
+  },
+  {
+   "id": "e042f38cbde7c7b6",
+   "url": "https://news.yahoo.co.jp/pickup/6606867?source=rss",
+   "title_original": "「人生100年時代」働く60代の不安",
+   "source": "Yahoo!ニュース 経済",
+   "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/19/5b4de5a25aab946e453b912cac7d8c454c89c84189d2b0370042e25342b5b77a.jpg",
+   "region": "国内",
+   "published": "2026-12-19T13:33:09+00:00",
+   "title_ja": "人生100年時代で働く60代の心配事",
+   "one_line": "長く生きる時代になり、60代で働く人の不安について考えています。",
+   "what": "60代の人が働くことについて、どのような不安を抱えているかという話題です。",
+   "background": "昔と比べて日本は平均寿命が延び、人生が長くなりました。そのため、60歳を過ぎても働き続ける人が増えていますが、仕事の内容や収入、健康などの面で悩むことも少なくありません。",
+   "impact": "今すぐ生活が変わるわけではありませんが、将来どのように働き、生活していくかを考えるきっかけになります。",
+   "genre": "経済",
+   "category": "働く・くらしのお金",
+   "terms": [],
+   "importance": 3
+  },
+  {
+   "id": "7f6fb76eecc8a2c5",
+   "url": "https://www.sankei.com/article/20261219-IMSUWDAJUZO5NDH35NKAA75BBY",
+   "title_original": "女性と子供ら計19人死亡 イタリア南部、移民ボート遭難 斡旋業者による密航か",
+   "source": "産経新聞 国際",
+   "image": "https://www.sankei.com/resizer/v2/YUOCCIU3SBKGTBXJQIBW37WFGI.jpg?auth=ad17a39b63009506f69bf1d84abbe1ad5bde250b6de1a1befa037fe55bf28dc7&quality=50&smart=true&width=1200&height=675",
+   "region": "国内",
+   "published": "2026-12-19T13:28:13+00:00",
+   "title_ja": "イタリア南部で移民のボートが事故",
+   "one_line": "イタリアの南の海で、外国から海を渡ってきた人たちのボートが事故に遭いました。",
+   "what": "イタリア南部で、女性や子どもを含む19人が亡くなるボートの事故がありました。不法な移動を手助けする業者による密航だったと伝えられています。",
+   "background": "世界には、戦争や貧しさから逃れるために、危険な方法で海を渡って別の国へ移り住もうとする人たちがいます。そうした人たちにつけ込んで大金を得ようとする業者が存在し、問題になっています。",
+   "impact": "今すぐ日本の暮らしに直接影響するものではありませんが、世界で起きている問題や安全について考えるニュースです。",
+   "genre": "国際",
+   "category": "その他の地域",
+   "terms": [],
+   "importance": 3
+  },
+  {
+   "id": "b555c62798df2513",
+   "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf",
+   "title_original": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+   "source": "Deutsche Welle",
+   "image": "https://static.dw.com/image/68744088_6.jpg",
+   "region": "海外",
+   "published": "2026-12-19T12:34:00+00:00",
+   "title_ja": "ニジェールでのマハミド・アラブ人の追放",
+   "one_line": "アフリカの国ニジェールで、特定のグループの人たちが追い出され、将来が不安視されています。",
+   "what": "ニジェールからマハミド・アラブ人の集団が追い出され、隣国などに大勢の人が避難する事態になっています。アイデンティティや安全面での心配が続いています。",
+   "background": "国や地域によっては、政治の不安定さや民族の対立などが原因で、特定のグループの人たちが住む場所を追われることがあり、国際的な問題となっています。",
+   "impact": "今すぐ日本の暮らしを変えるものではありませんが、世界の国ぐにで起きている安全保障や人々の暮らしにかかわる問題です。",
+   "genre": "国際",
+   "category": "その他の地域",
+   "terms": [],
+   "importance": 3
+  },
   {
    "id": "7508e094b038cc19",
    "url": "https://mainichi.jp/articles/20261219/k00/00m/010/168000c",
@@ -719,6 +1057,29 @@
    "importance": 3
   },
   {
+   "id": "06de182a63211fff",
+   "url": "https://www.sankei.com/article/20261219-XMHNOUYHUBJAZFB7FKJSQHQCK4",
+   "title_original": "「処理途上水」の浄化開始へ 東電、28年度以降海洋放出方針 漏洩リスク減少狙う",
+   "source": "産経新聞 経済",
+   "image": "https://www.sankei.com/resizer/v2/LPONRP5AEZKDBM2V4AAMUEYQQI.jpg?auth=ab652966d325e23dba8b25411c3bae7d7a0642ba88e438915fa7070224e54493&quality=50&focal=1989%2C1174&width=1200&height=675",
+   "region": "国内",
+   "published": "2026-12-19T07:49:44+00:00",
+   "title_ja": "東京電力、処理途上水の浄化開始へ　海洋放出の方針",
+   "one_line": "東京電力が、まだ完全にきれいになっていない水を浄化してから海へ流す方針を決めました。",
+   "what": "東京電力が、まだ完全にきれいになっていない状態の水である「処理途上水」をきれいに浄化し、2028年度以降に海へ流す方針を明らかにしました。漏れ出る心配を減らすことが狙いです。",
+   "background": "原子力発電所では、燃料を冷やすために使った水や、外から流れ込んだ水が発生します。これらをきれいにして保管していますが、さらに安全に管理するための方法や、どこへどのように処分するかについて、これまでもさまざまな議論や検討が続けられてきました。",
+   "impact": "今すぐ私たちの生活やお金のやり取りが変わるわけではありませんが、海の環境や安全の確保に関わる大切な問題として、今後の取り組みが注目されます。",
+   "genre": "経済",
+   "category": "エネルギー・環境",
+   "terms": [
+    {
+     "word": "処理途上水",
+     "meaning": "放射性物質を取り除く作業の途中で、まだ完全に基準を満たすほどきれいになっていない水のこと。"
+    }
+   ],
+   "importance": 3
+  },
+  {
    "id": "07f6502692c7d141",
    "url": "https://www.nikkei.com/article/DGXZQOUB145WK0U6A211C2000000",
    "title_original": "外貨建て社債とは 円よりも巨額調達が可能",
@@ -740,6 +1101,75 @@
     }
    ],
    "importance": 2
+  },
+  {
+   "id": "b9eb69a687807353",
+   "url": "https://www.nikkei.com/article/DGXZQOUB25BNT0V21C26A1000000",
+   "title_original": "企業の成長マネー海外頼み、外債が国内債の1.5倍に エーザイ40年ぶり",
+   "source": "日本経済新聞 市場",
+   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023444014122026000000-3.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=ec9c13a02f5381839b25d2ecbc9acbae",
+   "region": "国内",
+   "published": "2026-12-19T07:29:14+00:00",
+   "title_ja": "企業の成長マネー、海外からの借り入れが国内を上回る",
+   "one_line": "日本の企業が事業を広げるためのお金を、国内ではなく海外から借りる動きが広がっています。",
+   "what": "日本の企業が事業資金を調達する際、日本国内ではなく海外の市場で債券を発行する動きが強まっています。その額が国内で発行されたもののおよそ1.5倍に上り、エーザイという会社が40年ぶりに海外で債券を出したことも伝えられています。",
+   "background": "会社が新しい事業を始めたり工場を建てたりするには、大きなお金が必要です。お金を集める方法の一つが「債券」という証書を発行して投資家からお金を借りる仕組みで、金利の高さや、どちらの市場が資金を集めやすいかによって、国内と海外のどちらを選ぶかが変わります。",
+   "impact": "今すぐ私たちの家計に直接影響するわけではありませんが、日本の企業がどこからお金を集めて活動しているのか、国内の金融市場のあり方を考える上で一つの大切な動きとなります。",
+   "genre": "経済",
+   "category": "円安・株・金利",
+   "terms": [
+    {
+     "word": "外債",
+     "meaning": "日本以外の国や、外国の通貨を使って発行される債券のこと。企業や国がお金を借りるために使います。"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "65cca4cbb0540286",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94297",
+   "title_original": "「トーハン」書籍通販サイト 会員約300万人の情報漏えい可能性",
+   "source": "NHKニュース 経済",
+   "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94297/20261219de94297_E0000147912_1_l.jpg",
+   "region": "国内",
+   "published": "2026-12-19T07:23:00+00:00",
+   "title_ja": "出版取り次ぎ大手トーハン、通販サイトで情報漏えいの恐れ",
+   "one_line": "本の卸売を手がけるトーハンの通販サイトで、会員の個人情報が漏れた恐れが出ています。",
+   "what": "出版物の卸売を手がける大手の会社「トーハン」が運営する本の通販サイトが、外部からの不正なアクセスを受けました。そのため、サイトに登録していた会員およそ300万人分の個人情報が外に漏れてしまった可能性があります。",
+   "background": "私たちが本屋さんやインターネットで本を買うとき、本は出版社から直接届くのではなく、「出版取り次ぎ」という間に立って書店へ本を配る大きなお会社を経由して届きます。また、インターネット通販では氏名や住所などの大切な情報を預かる仕組みが使われています。",
+   "impact": "自分や家族がこの通販サイトに登録している場合、不正に利用されていないかなど、今後の会社の案内や注意喚起に気を付ける必要があります。",
+   "genre": "経済",
+   "category": "企業・産業",
+   "terms": [
+    {
+     "word": "出版取り次ぎ",
+     "meaning": "出版社と本屋さんとの間に立って、本をまとめて買い取り、全国の書店へ届けたり調整したりする仕事や会社ののこと。"
+    }
+   ],
+   "importance": 3
+  },
+  {
+   "id": "766edd05a423bd1a",
+   "url": "https://toyokeizai.net/articles/-/967765",
+   "title_original": "｢責任を持ってやってくれ｣…安倍首相､諮問会議で白川日銀総裁を一喝 2％物価目標への道② | 政治・経済・投資 | 東洋経済オンライン",
+   "source": "東洋経済オンライン",
+   "image": "https://tk.ismcdn.jp/mwimgs/b/3/1200w/img_b3e54e1b1d8aafcc654fac7a468f104f249970.jpg?nextgen=false",
+   "region": "国内",
+   "published": "2026-12-19T07:00:00+00:00",
+   "title_ja": "過去の政権と日銀の物価目標をめぐる動きの振り返り",
+   "one_line": "昔、日本の政府と日本銀行の間で、物価の目標をどうするかをめぐるやり取りがありました。",
+   "what": "2012年頃、モノの値段がなかなか上がらない「デフレ」が続いていた日本で、当時の安倍首相が日本銀行の白川総裁に対し、物価を2パーセント上げる目標に向かって強く取り組むよう迫ったという過去の経緯が伝えられています。",
+   "background": "日本銀行は、日本のお金や金利の調整を通じて景気や物価を安定させる役割を持つ「中央銀行」です。政府が目指す経済政策と、日本銀行が持つ独立した判断のバランスをどのように取るかについては、これまでもさまざまな議論や調整が重ねられてきました。",
+   "impact": "これは過去の出来事についての記事であり、今の私たちの生活や物価に直接すぐ影響が出るものではありませんが、政府と中央銀行の関係の歴史を知る手がかりになります。",
+   "genre": "経済",
+   "category": "景気・物価",
+   "terms": [
+    {
+     "word": "インフレ目標政策",
+     "meaning": "物価が上がっていく割合の目標をあらかじめ決め、その数字を達成できるように中央銀行が金利などを調整する政策のこと。"
+    }
+   ],
+   "importance": 3
   },
   {
    "id": "65afb7f0bacb902d",
@@ -7103,426 +7533,6 @@
     {
      "word": "武装ギャング",
      "meaning": "銃などの武器を不正に所持し、治安を乱したり犯罪行為を行ったりする非公式な集団のことです。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b76ee042d4e0dee8",
-   "url": "https://www.france24.com/en/live-news/20261211-afghan-polio-vaccine-drive-at-risk-as-new-ban-hits-women",
-   "title_original": "Afghan polio vaccine drive at risk as new ban hits women",
-   "source": "France 24",
-   "image": "https://s.france24.com/media/display/950a3fd4-f53b-11f1-a2fa-79671445f994/w:1024/p:16x9/b0aaf615046919298c35e0ff5a75da307a41e932.jpg",
-   "region": "海外",
-   "published": "2026-12-11T08:19:28+00:00",
-   "title_ja": "アフガニスタンで女性によるポリオワクチンの普及活動が禁止に",
-   "one_line": "アフガニスタンで女性がポリオワクチンを届ける活動を行うことが禁止されました。",
-   "what": "アフガニスタンで、ポリオという病気のワクチンを配る活動から女性が禁止されたことが医療従事者への取材で分かりました。現地ではポリオにかかる人が増えており、病気を防ぐための取り組みがうまくいかなくなることが心配されています。",
-   "background": "ポリオはウイルスによって足などが麻痺することがある感染症で、ワクチンで予防できます。発展途上国などで家庭をまわってワクチンを届ける活動では、地域の文化や習慣の理由から、家に入って子どもに接することができる女性の働き手がとても重要な役割を担っています。",
-   "impact": "今すぐ日本の暮らしに直接影響が出るわけではありませんが、世界で感染症の予防活動が遅れると、病気の再拡大など国際的な保健環境全体に影響が出る可能性があります。",
-   "genre": "国際",
-   "category": "その他の地域",
-   "terms": [
-    {
-     "word": "ポリオ",
-     "meaning": "ウイルスによって手足が麻痺することがある感染症で、ワクチンで防ぐことができる病気のこと。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "c463544ef0970607",
-   "url": "https://www.nikkei.com/article/DGXZQODZ00008_R11C26A2000000",
-   "title_original": "ヴィッツ社長COOに大西秀一氏",
-   "source": "日本経済新聞",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4018797011122026000000-1.jpg?auto=compress&bg=FFFF&fill=blur&fit=fill&fm=jpg&h=630&upscale=false&w=1200&s=fc886b0346215f4445736887a9898138",
-   "region": "国内",
-   "published": "2026-12-11T08:17:35+00:00",
-   "title_ja": "ヴィッツの新しい社長兼最高執行責任者に大西秀一氏が就任",
-   "one_line": "企業のヴィッツで、新しい社長兼最高執行責任者に大西秀一さんが就任します。",
-   "what": "企業のヴィッツで、新しい社長兼最高執行責任者（COO）に大西秀一さんが就任する人事が発表されました。企業のリーダー役を代えることで、今後の経営体制を整えていくことになります。",
-   "background": "企業では、将来の事業方針を決めたり実際の仕事を細かく指揮したりするために、社長や最高執行責任者などの役員を置きます。最高執行責任者（COO）は、会社の目標に合わせて日々の現場での活動や事業の実行をまとめる大切な役割を担っています。",
-   "impact": "今すぐ私たちの生活に大きな変化が起きるわけではありませんが、会社の社長が変わることで、その企業が新しく提供する製品やサービスなどに影響を与えることがあります。",
-   "genre": "経済",
-   "category": "企業・産業",
-   "terms": [
-    {
-     "word": "COO",
-     "meaning": "最高執行責任者のことで、会社の日々の事業活動を実際に取りまとめる役職のこと。"
-    }
-   ],
-   "importance": 1
-  },
-  {
-   "id": "5ddf7b3bf4f275da",
-   "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "title_original": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-   "source": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-whisky-vtbj/11xp-whisky-vtbj-mediumSquareAt3X.jpg",
-   "region": "海外",
-   "published": "2026-12-11T08:17:35+00:00",
-   "title_ja": "インドとイギリスがスコッチウイスキーの関税をめぐり対立",
-   "one_line": "インドとイギリスの間で、ウイスキーにかける税金をめぐる話し合いが難航しています。",
-   "what": "世界でも有数のウイスキー市場であるインドとイギリスの間で、スコッチウイスキーにかける税金を安くするかどうかについて意見が対立しています。両国の間には包括的な貿易の約束がありますが、関税をめぐる話し合いが続いています。",
-   "background": "関税とは、外国から品物を輸入するときにかける税金のことです。自分の国の産業を守るために高くすることがありますが、貿易を活発にするために国同士の協定で安くすることもあります。協定を結ぶ際でも、お互いに譲れない品目があると交渉が難しくなります。",
-   "impact": "今すぐ私たちの生活に直接影響するものではありませんが、国同士の貿易ルールが変わることで、世界的なウイスキーの取引量や価格に影響を与える可能性があります。",
-   "genre": "国際",
-   "category": "貿易・関税",
-   "terms": [
-    {
-     "word": "関税",
-     "meaning": "外国から品物を輸入するときに、自国の産業保護や税収入のためにかかる税金のこと。"
-    }
-   ],
-   "importance": 2
-  },
-  {
-   "id": "0cffeb7e7af58a82",
-   "url": "https://www.sankei.com/article/20261211-SPM7JNW3ORLWRBR23F7REYA2SQ/?outputType=asynd",
-   "title_original": "習氏が訪米しトランプ氏と会談へ 13～16日、フロリダ州マイアミでG20首脳会議に出…",
-   "source": "産経新聞 国際",
-   "image": "https://www.sankei.com/resizer/v2/XSZVUYMHBVMS7CX27KBQTGIBSU.jpg?auth=3314ef1f9de55bfeea90cca1b685b6730854db0e9ee676d29da8f26a0c8eba49&quality=50&focal=1895%2C917&width=1200&height=675",
-   "region": "国内",
-   "published": "2026-12-11T08:16:04+00:00",
-   "title_ja": "中国の習近平国家主席がアメリカでトランプ氏と会談へ",
-   "one_line": "中国の習近平国家主席がアメリカを訪問し、トランプ氏と会談を行う予定です。",
-   "what": "中国の習近平国家主席が、13日から16日にかけてアメリカのフロリダ州マイアミで開催されるG20首脳会議に出席し、トランプ氏と首脳会談を行う予定であることが伝えられました。",
-   "background": "G20首脳会議は、世界の中の主要な国や地域のリーダーが集まり、世界経済の成長や国際社会の課題について話し合う場です。特にアメリカと中国は世界で大きな経済規模と影響力を持つため、両国のトップが直接会ってどのような議論を行うか注目されます。",
-   "impact": "今すぐ身近な暮らしが変わるわけではありませんが、アメリカと中国の関係や話し合いの結果は、世界全体の貿易や経済の動き、国際情勢に影響を与えることがあります。",
-   "genre": "国際",
-   "category": "中国・アジア",
-   "terms": [
-    {
-     "word": "G20首脳会議",
-     "meaning": "世界主要国のリーダーが集まり、世界経済や地球規模の課題について話し合う国際会議のこと。"
-    }
-   ],
-   "importance": 4
-  },
-  {
-   "id": "959bf76a13d82336",
-   "url": "https://www.nikkei.com/article/DGXZQOUA117QE0R11C26A2000000",
-   "title_original": "27年度の雇用保険料率1.35%に 厚労省の部会が了承",
-   "source": "日本経済新聞 経済",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4018429011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=32ade57d9db5974871b07f3b213db350",
-   "region": "国内",
-   "published": "2026-12-11T08:15:00+00:00",
-   "title_ja": "2027年度の雇用保険料率1.35％に 厚生労働省の部会が認める",
-   "one_line": "働いている人と会社が払う雇用保険料の割合を、2027年度に1.35％にすることが決まりました。",
-   "what": "厚生労働省の専門の会議で、2027年度の雇用保険の料率を1.35％にすることが認められました。雇用保険は、働く人が失業したときなどに手当を受け取るための制度です。給料から引かれる保険料の割合が新しく示されました。",
-   "background": "雇用保険は、会社で働く人が仕事を失ったときに生活を支える給付金を出したり、再就職を支援したりする仕組みです。働く人と雇っている会社の両方が、お給料に応じたお金を出し合って成り立っています。集めるお金の割合（保険料率）は、社会の状況や給付に必要な費用に合わせて見直されます。",
-   "impact": "働く人が払う保険料や会社が負担するお金が変わるため、毎月の給料の受け取り額や会社の支出に影響します。今すぐ変わるものではありませんが、2027年度からの暮らしのお金に関わってくる動きです。",
-   "genre": "経済",
-   "category": "働く・くらしのお金",
-   "terms": [
-    {
-     "word": "雇用保険料率",
-     "meaning": "会社で働く人や会社が、毎月のお給料の中から支払う雇用保険のお金の割合のことです。"
-    },
-    {
-     "word": "厚生労働省",
-     "meaning": "医療や年金、働く環境や福祉など、国民の暮らしを守る仕事を担当する国の省庁です。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "c4fc9803770f8088",
-   "url": "https://www.asahi.com/articles/ASVDB3SXXVDBUTFK00WM.html",
-   "title_original": "トランプ氏の要求、防衛費急増に影響は 高市首相「圧力受けてない」",
-   "source": "朝日新聞 政治",
-   "image": "https://imgopt.asahi.com/ogp/AS20261211001373_comm.jpg",
-   "region": "国内",
-   "published": "2026-12-11T08:08:28+00:00",
-   "title_ja": "アメリカの防衛費要求に高市早苗首相「圧力は受けていない」",
-   "one_line": "アメリカのトランプ氏からの防衛費に関する求めについて、高市早苗首相は圧力を受けていないと語りました。",
-   "what": "日本の防衛費が大きく増えていることについて、アメリカのトランプ氏からの要求が関係しているのではないかという見方が出ています。これに対し、高市早苗首相は記者などの質問に対し、圧力を受けたわけではないと強調しました。",
-   "background": "日本とアメリカは安全保障条約を結んでおり、協力して国を守る体制をとっています。アメリカ側から日本に対し、自国を守るための費用や役割をもっと増やすよう求められることがあり、日本の防衛費をどれくらい増やすべきかについては国内でもさまざまな議論が行われています。",
-   "impact": "防衛費は国の税金を使って支払われるため、金額が増えれば他の予算や税金の負担に影響する可能性があります。日本がどのように国を守り、お金を使うかに関わる大切な問題です。",
-   "genre": "政治",
-   "category": "安全保障・防衛",
-   "terms": [
-    {
-     "word": "防衛費",
-     "meaning": "国の安全を守るために、自衛隊の装備を揃えたり基地を管理したりするのに使われるお金です。"
-    }
-   ],
-   "importance": 4
-  },
-  {
-   "id": "2aea3346a94a3002",
-   "url": "https://www.sankei.com/article/20261211-AKK5YKHYH5NBJM7WEDO6ORBKOA",
-   "title_original": "全国銀行協会、12万件の個人情報流出を謝罪「多大なるご迷惑」 借り入れ情報も漏洩か",
-   "source": "産経新聞 経済",
-   "image": "https://www.sankei.com/resizer/v2/SVJURHW2ABJPLBFWF2YCWHIJRE.jpg?auth=3e86929dea7de6b720a9b0c0c19a0bb6924f7fdb047af5b3eaadc161d474948a&quality=50&focal=1940%2C944&width=1200&height=675",
-   "region": "国内",
-   "published": "2026-12-11T08:07:41+00:00",
-   "title_ja": "全国銀行協会が個人情報の流出を謝罪しました",
-   "one_line": "全国の銀行が参加する組織から、お金を借りた情報などたくさんの個人情報が外に出てしまいました。",
-   "what": "全国銀行協会が、12万件の個人情報が流出してしまったことについて、多くの人に迷惑をかけたとして謝罪しました。お金を借りたときの情報も含まれているとみられています。",
-   "background": "全国銀行協会は、日本にあるたくさんの銀行が仲間を作って、銀行同士の決まりを決めたり相談したりするために作った組織です。銀行を使う人のお金や暮らしの大切な情報を扱っています。",
-   "impact": "今すぐ私たちの生活が大きく変わるわけではありませんが、自分の大切な情報が正しく守られているか、これからの詳しい調査や説明に注目する必要があります。",
-   "genre": "経済",
-   "category": "企業・産業",
-   "terms": [
-    {
-     "word": "個人情報",
-     "meaning": "名前や住所、電話番号など、その人個人が誰だか分かる大切な情報ののことです。"
-    }
-   ],
-   "importance": 4
-  },
-  {
-   "id": "2de859b57eaa5d04",
-   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-   "title_original": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-   "source": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
-   "region": "海外",
-   "published": "2026-12-11T08:06:14+00:00",
-   "title_ja": "イスラエルの新しい首相にアイゼンコット氏",
-   "one_line": "イスラエルで首相が変わり、対立するグループをまとめる新しい政権がスタートすることになりました。",
-   "what": "イスラエルで、これまでのネタニヤフ首相に代わって、中道・右派の野党を率いるアイゼンコット氏が新しい首相になり、これまでの対立の時代を終わらせると誓いました。",
-   "background": "イスラエルでは、政治の考え方が違ういくつもの政党が話し合って仲間を作り、力を合わせて政治を行っています。首相を決めるためには、多くの政党の賛成を集めてグループを作る必要があります。",
-   "impact": "中東の政治の大きな動きは、その地域の平和や、日本を含む世界中の国々との関係、エネルギーの値段などに影響を与えることがあります。",
-   "genre": "国際",
-   "category": "中東",
-   "terms": [
-    {
-     "word": "連立政権",
-     "meaning": "ひとつの政党だけでは数が足りないときに、複数の政党が仲間を組んで一緒に政治を行う仕組みのことです。"
-    }
-   ],
-   "importance": 4
-  },
-  {
-   "id": "f7ff5f9de83501b8",
-   "url": "https://www.nikkei.com/article/DGXZQOUF115OK0R11C26A2000000",
-   "title_original": "「鳥貴族」のエターナルG、8〜10月純利益90%減 原材料費上昇で",
-   "source": "日本経済新聞 市場",
-   "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4017273011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=6b2e0d32df66d8769f8e82674ff5ebb6",
-   "region": "国内",
-   "published": "2026-12-11T08:02:52+00:00",
-   "title_ja": "「鳥貴族」の会社、8月から10月の利益が大幅に減る",
-   "one_line": "焼き鳥チェーン「鳥貴族」を運営する会社が、材料の値段が上がったことで利益が大きく減りました。",
-   "what": "「鳥貴族」を運営するエターナルホスピタリティグループの8月から10月までの間の純利益が、前の年の同じ時期と比べて90%減りました。材料の値段が上がったことが大きな原因です。",
-   "background": "飲食店などの会社は、お店でお客さんに料理を出すために、お肉や野菜などの材料をあちこちから仕入れています。材料の値段が上がると、お店の利益を圧迫する仕組みになっています。",
-   "impact": "今すぐお店のメニューや値段がどうなるかは分かりませんが、多くの企業が材料費の値上がりに苦しんでいる様子を表しています。",
-   "genre": "経済",
-   "category": "企業・産業",
-   "terms": [
-    {
-     "word": "純利益",
-     "meaning": "会社が売り上げたお金から、材料費や働いている人のお給料、税金などすべての費用を引いたあとに残る最終的なもうけのことです。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "cb31030e0604e47b",
-   "url": "https://www.bbc.com/japanese/articles/cme87kpr71kwo",
-   "title_original": "ウクライナがロシア都市を攻撃、14人死亡 南部タガンログ",
-   "source": "BBC NEWS JAPAN",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg",
-   "region": "国内",
-   "published": "2026-12-11T07:59:13+00:00",
-   "title_ja": "ウクライナの攻撃でロシア南部で14人が死亡",
-   "one_line": "ウクライナのドローン攻撃によりロシアの都市で多くの人が亡くなり、全面侵攻後で最多の被害となりました。",
-   "what": "ロシア南部の都市タガンログで、ウクライナによるドローンを使った攻撃があり、14人が死亡しました。これは2022年の侵攻開始以降の攻撃としては、多くの死者が出た事例の一つです。",
-   "background": "ロシアとウクライナは、2022年から激しい軍事的な衝突を続けています。お互いの国や支配している地域に向けて、飛行機やドローンなどを使った攻撃を日々行っています。",
-   "impact": "遠くの国の出来事ですが、戦争が長引くことで世界中の物の値段やエネルギーの供給に影響を与え続けており、平和の大切さを考えさせられる問題です。",
-   "genre": "国際",
-   "category": "ウクライナ・ロシア",
-   "terms": [
-    {
-     "word": "ドローン",
-     "meaning": "人が乗らずに、遠くから無線などで操作して空を飛ばすことができる小型の飛行機のことです。"
-    }
-   ],
-   "importance": 4
-  },
-  {
-   "id": "44fbdb26d3cdd6be",
-   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-   "title_original": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "source": "CNBC",
-   "image": "https://image.cnbcfm.com/api/v1/image/108258048-1769589997098-gettyimages-1857988210-svizzera-grigioni_davosalvaneu655991.jpeg?v=1774953882&w=1920&h=1080",
-   "region": "海外",
-   "published": "2026-12-10T13:54:23+00:00",
-   "title_ja": "スイスの中央銀行が金利をゼロに据え置く方針を決定",
-   "one_line": "スイスの中央銀行が2026年最後の話し合いで金利をゼロに保つと決めました。",
-   "what": "スイスの中央銀行が、2026年最後の金融政策の話し合いで、政策金利を0％のままにする方針を決めました。アメリカのトランプ氏が世界で一番低い金利にしたいと考えている中での動きとなりました。",
-   "background": "金利とは、銀行にお金を預けたり借りたりするときにやり取りする「お金の値段や手数料」のようなものです。中央銀行は、国全体の景気や物価のバランスをとるために、この金利を上げたり下げたりする大切な役割を持っています。",
-   "impact": "今すぐ日本の私たちの生活が直接変わるわけではありませんが、世界全体の金利の動きや、お金の貸し借りの仕組みを考えるうえで大切なニュースです。",
-   "genre": "経済",
-   "category": "円安・株・金利",
-   "terms": [
-    {
-     "word": "政策金利",
-     "meaning": "国の中央銀行が設定する、すべての金利の基準となる大切な金利のことです。景気を良くしたり物価を安定させたりするために調整されます。"
-    },
-    {
-     "word": "中央銀行",
-     "meaning": "その国のお札を発行したり、銀行の銀行として金利を調整したりして、国のお金のめぐりを管理する特別な銀行のことです。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "88a714d33015be4e",
-   "url": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
-   "title_original": "Spanish police suspect Morocco government role in Ceuta border surge",
-   "source": "France 24",
-   "image": "https://s.france24.com/media/display/0cf6d932-a517-11f1-b815-005056bfb2b6/w:1024/p:16x9/AP26233420530465.jpg",
-   "region": "海外",
-   "published": "2026-12-10T13:52:17+00:00",
-   "title_ja": "スペイン警察がセウタでの移民急増へのモロッコ政府の関与を調査",
-   "one_line": "スペインの警察が、国境に多くの人が押し寄せた問題でモロッコ政府の関わりを疑っています。",
-   "what": "スペインの国家警察が木曜日、北アフリカにあるスペインの都市セウタの国境に多くの人が押し寄せた問題について、モロッコ当局が計画し利用した疑いがあると発表しました。セウタには領有権を主張するモロッコ側から多数の移動する人々が殺到していました。",
-   "background": "セウタはアフリカ大陸の北部にありますが、スペインの領土となっている場所です。この地域はヨーロッパに入ろうとする人々が陸づたいに通る場所の一つになっており、周辺の国々との間で立場や主張の違いから様々な問題が起きることがあります。",
-   "impact": "今すぐ私たちの暮らしに直接の影響が出る話ではありませんが、国と国の間のルールや、国境をめぐる問題がどのように扱われているかを知るための大切な出来事です。",
-   "genre": "国際",
-   "category": "ヨーロッパ",
-   "terms": [
-    {
-     "word": "領有権",
-     "meaning": "ある土地や海域を自分たちの国のものであるとして、支配し治める権利のことです。国同士で意見が対立することがあります。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "653e920cfbb571f0",
-   "url": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
-   "title_original": "Is Javier Milei Making Argentina Great Again?",
-   "source": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00int-argentina-milei-01-mhzk/00int-argentina-milei-01-mhzk-mediumSquareAt3X.jpg",
-   "region": "海外",
-   "published": "2026-12-10T13:50:24+00:00",
-   "title_ja": "アルゼンチンの大統領が財政赤字の解消とインフレ抑制を達成",
-   "one_line": "アルゼンチン大統領が赤字の解消と物価高の落ち着きを実現しましたが、市民の生活はまだ楽になっていません。",
-   "what": "アルゼンチンの大統領が、国の予算の赤字をなくすことや、物価の高騰を抑えるという大きな目標を達成しました。しかし、市民の生活はまだ豊かな経済の成長を実感できる状態にはなっていません。",
-   "background": "国の予算の赤字とは、国が使うお金が税金などで集めたお金を上回って借金が増えている状態のことです。インフレとは、モノの値段が上がり続けてお金の価値が下がることです。これらを立て直すには、国全体の仕組みを大きく変える必要があります。",
-   "impact": "直接日本の生活が変わるわけではありませんが、国が財政を立て直す改革を行ったとき、人々の暮らしにどのような時間が流れるのかを考える手がかりになります。",
-   "genre": "国際",
-   "category": "その他の地域",
-   "terms": [
-    {
-     "word": "予算の赤字",
-     "meaning": "国が使うお金の合計が、税金などの収入を上回ってしまい、足りない分を借金でまかなっている状態のことです。"
-    },
-    {
-     "word": "インフレ",
-     "meaning": "モノの値段が全体的に上がり続けることで、これまでと同じお金では買えるものが少なくなってしまう現象のことです。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "fb84a389ea1c1841",
-   "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
-   "title_original": "What’s behind growing US-Ukraine tensions?",
-   "source": "Al Jazeera",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aaced-1796910317.jpg?resize=1920%2C1440",
-   "region": "海外",
-   "published": "2026-12-10T13:47:01+00:00",
-   "title_ja": "アメリカとウクライナの関係がうまくいっていない話",
-   "one_line": "ウクライナの大統領が、アメリカの指導者のロシアへの態度に不満を示しています。",
-   "what": "ウクライナのゼレンスキー大統領が、アメリカのトランプ大統領には戦争を終わらせる強い気持ちがないと考えていると伝えられています。トランプ氏がロシアに近づいていることが原因のようです。",
-   "background": "ウクライナとロシアは、何年も続く激しい戦争を続けています。ウクライナは、多くの国から兵器やお金の支援を受けて戦っています。中でもアメリカは、ウクライナにとって最も大切な支援国の一つでした。しかし、アメリカの新しい指導者のやり方によって、両国の協力関係が揺らいでいます。",
-   "impact": "今すぐ私たちの生活がどうこうなるわけではありませんが、世界の平和やエネルギーの値段などに大きな影響を与える問題です。",
-   "genre": "国際",
-   "category": "ウクライナ・ロシア",
-   "terms": [],
-   "importance": 4
-  },
-  {
-   "id": "83fcad35c3e7dfe9",
-   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
-   "title_original": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
-   "source": "Al Jazeera",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a9dee4224-1796906478.jpg?resize=1920%2C1440",
-   "region": "海外",
-   "published": "2026-12-10T13:43:41+00:00",
-   "title_ja": "カタールが2027年に向け赤字の予算を計画している話",
-   "one_line": "カタールが、周辺の戦争の影響で国の収入が減り、赤字の予算を組む方針を示しました。",
-   "what": "カタールの財務大臣が、イランとの戦争などの影響で国の収入が大きく減り、これまでにないほど厳しい状態が続いていると明らかにしました。その上で、2027年に向けて収入よりも支出が多い赤字の予算を目指すと発表しています。",
-   "background": "国は、税金や国の会社がもうけたお金などを集めて「予算」を立て、学校や道路、病院などの公共サービスに使います。しかし、戦争や大きなトラブルが起きると、国に入ってくるお金が減ったり、安全を守るためにお金が出ていったりして、やりくりが難しくなります。",
-   "impact": "中東の国々の経済が不安定になると、日本に届く石油やガスの値段や量に影響が出る可能性があります。",
-   "genre": "経済",
-   "category": "予算・税金",
-   "terms": [
-    {
-     "word": "予算",
-     "meaning": "国や会社が、これからの一年間で「いくらお金を稼いで、何にいくら使うか」の計画を立てたもの。"
-    },
-    {
-     "word": "赤字",
-     "meaning": "使ったお金や予定している支出が、入ってきた収入よりも多くなっている状態のこと。"
-    }
-   ],
-   "importance": 3
-  },
-  {
-   "id": "f94fc7fd65e6ab3a",
-   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "title_original": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "source": "CNBC",
-   "image": "https://image.cnbcfm.com/api/v1/image/108547570-1794323517569-gettyimages-2300828388-US-NEW_YORK-US_INFLATION-SEPTEMBER-RISE.jpeg?v=1794323558&w=1920&h=1080",
-   "region": "海外",
-   "published": "2026-12-10T13:42:08+00:00",
-   "title_ja": "アメリカの11月の消費者物価が少し下がった話",
-   "one_line": "アメリカの11月のモノやサービスの値段が前の月より下がりましたが、1年前からは上がっています。",
-   "what": "アメリカの11月の消費者物価指数は、前の月と比べてわずかに下がりました。しかし、1年前の同じ時期と比べると、全体の値段の上がり幅は3.7%となっています。",
-   "background": "「物価」とは、お店で買う食べ物や日用品、サービスなどの値段のことです。国は、この物価がどれくらい上がったり下がったりしているかを調べて発表しています。値段が上がりすぎると買い物が大変になり、下がりすぎると景気が悪くなるため、国は物価の動きをとても大切に見ています。",
-   "impact": "今すぐ私たちの暮らしが変わるわけではありませんが、アメリカの物価の動きは、世界中の景気や日本の物の値段にも関係してきます。",
-   "genre": "経済",
-   "category": "景気・物価",
-   "terms": [
-    {
-     "word": "消費者物価指数",
-     "meaning": "私たちが普段の暮らしで買うモノやサービスの値段が、どれくらい上がったり下がったりしたかを数字で表したもの。"
-    }
-   ],
-   "importance": 4
-  },
-  {
-   "id": "4e57500ae994e442",
-   "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "title_original": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-   "source": "The New York Times",
-   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg",
-   "region": "海外",
-   "published": "2026-12-10T13:42:04+00:00",
-   "title_ja": "ロシアの大統領がヨーロッパに向けて警告した話",
-   "one_line": "ロシアのプーチン大統領が記者会見で、ウクライナを支えるヨーロッパの国々に警告しました。",
-   "what": "ロシアのプーチン大統領が、一年の締めくくりに行う記者会見で、ウクライナを応援するヨーロッパの国々を強く批判しました。その中で、ロシアの核の力を見せつけながら、戦争がさらに広がる危険性について警告を発しました。",
-   "background": "ロシアとウクライナの戦争には、ウクライナを助けたいヨーロッパやアメリカなどの国々も深く関わっています。ロシアは自分たちの力や兵器の存在を示すことで、他の国々がウクライナを支援するのをやめさせようとする動きを見せることがあります。",
-   "impact": "今すぐ私たちの生活に直接影響するわけではありませんが、世界の国々の緊張が高まると、日本の安全や世界経済に心配な影響が出ることがあります。",
-   "genre": "国際",
-   "category": "ウクライナ・ロシア",
-   "terms": [],
-   "importance": 4
-  },
-  {
-   "id": "49870da24790995d",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-   "title_original": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-   "source": "The Guardian",
-   "image": "https://i.guim.co.uk/img/media/8981f009d2a2179e694aef519590eb449ae2a0bb/2156_2609_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=53ad91266826e4ddb3bd111190b5a176",
-   "region": "海外",
-   "published": "2026-12-10T13:37:00+00:00",
-   "title_ja": "ロシアのプーチン大統領がテレビで記者会見",
-   "one_line": "ロシアのプーチン大統領が、テレビで何時間もかけて記者たちの質問に答える催しを開きました。",
-   "what": "ロシアのプーチン大統領が、テレビの生放送で記者や国民からの質問に答える会見を開きました。これにあわせて、ロシアの独立系新聞社の記者に懲役5年10か月の有罪判決が言い渡されたことも伝えられています。",
-   "background": "ロシアでは、大統領が1年の終わりにこうした大規模な会見を開き、国内外の政策や自分たちの考えを説明することが恒例となっています。また、ロシアには政府のやり方を批判するメディアや記者が存在しますが、近年はこうした活動への取り締まりが厳しくなっていると伝えられています。",
-   "impact": "日本に直接的な影響がすぐに出るものではありませんが、ロシアの最高指導者がどのような考えを持っているのかや、国内の政治や言論の状況を知るための重要な材料となります。",
-   "genre": "国際",
-   "category": "ヨーロッパ",
-   "terms": [
-    {
-     "word": "独立系",
-     "meaning": "政府や大きな組織からお金や命令を受けず、自分たちの判断だけで活動する様子。メディアの場合は、政府に遠慮せずニュースを伝えることを指します。"
     }
    ],
    "importance": 3
